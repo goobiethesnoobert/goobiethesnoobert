@@ -31,6 +31,7 @@
    $\small\color{#8c79a6}{\textsf{insert queerplatonic azuretime propaganda}}$
    <br>
       $\small\color{#58476e}{\textsf{i really like this person's art . see just-a-joey on tumblr or i.v.y on youtube}}$
+      $\Large\color{#58476e}{\textsf{PLEASE TALK 2 ME ABOUT PLATONIC LUCKYCLOVER AAAHHHHH}}$
 <br>
 <br>
   $\small\color{#334a36}{\textsf{below are userboxes feel free 2 ignore!}}$
