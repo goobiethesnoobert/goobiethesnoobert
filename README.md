@@ -1,4 +1,6 @@
 <p align="center">
+    <img width="800" src="https://files.catbox.moe/j91b0c.gif" alt="starry border">
+  <br>
 <img width="20" src="https://files.catbox.moe/4e1dci.gif" alt="bunny waving">  $\Large\color{#c8aeeb}{\textsf{˚˖𓍢ִ ❀ greetings! ❀࿐}}$  <img width="20" src="https://files.catbox.moe/v6u5b9.gif" alt="lavender?">
   <br>
   <br>
@@ -27,7 +29,7 @@
   <br>
   <br>
   <br>
-<img width="400" src="https://files.catbox.moe/j576qi.jpg" alt="art by just-a-joey on tumblr :D">
+<img width="400" src="https://files.catbox.moe/j576qi.jpg" alt="art by just-a-joey on tumblr :D"> 
 <br>
 <br>
    $\small\color{#8c79a6}{\textsf{insert queerplatonic azuretime propaganda}}$
@@ -38,4 +40,25 @@
       $\Large\color{#8c79a6}{\textsf{PLEASE TALK 2 ME ABOUT PLATONIC LUCKYCLOVER AAAHHHHH}}$
 <br>
 <br>
-
+  <img width="800" src="https://files.catbox.moe/j91b0c.gif" alt="starry border">
+  <br>
+<br>
+<img width="400" src="https://files.catbox.moe/ftp742.jpg" alt="moonstruck">
+  <br>
+  <img width="800" src="https://files.catbox.moe/j91b0c.gif" alt="starry border">
+  <br>
+  <br>
+  $\color{#547558}{\textsf{below are decor.. stamps, blinkies, userboxes... feel free 2 ignore 𖹭}}$
+  <br>
+  <br>
+  <img width="200" src="https://files.catbox.moe/f0bkvb.jpg" alt="you are loved!">  <img width="200" src="https://files.catbox.moe/0w8ftj.jpg" alt="this user loves the moon!">
+  <br>
+  <br>
+  <img width="100" src="https://files.catbox.moe/l14dvp.png" alt="sex repulsion does NOT make you immoral">  
+  <img width="100" src="https://files.catbox.moe/ik5eah.png" alt="a stamp of the moon, in purple"> 
+  <img width="100" src="https://files.catbox.moe/lks5jc.png" alt="BUG by kairikibear stamp">
+  <img width="100" src="https://files.catbox.moe/o83yji.gif" alt="pretty purple star glitters!">
+   <img width="100" src="https://files.catbox.moe/f6zvfi.gif" alt="a scrolling purple cityscape">
+     <img width="100" src="https://files.catbox.moe/r75eqr.png" alt="fuck ai">
+  <img width="100" src="https://files.catbox.moe/90zdrh.png" alt="eyes..">
+   <img width="100" src="https://files.catbox.moe/yxjfx8.png" alt="azure stampp">
