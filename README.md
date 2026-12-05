@@ -25,7 +25,7 @@
   <br>
    $\color{#547558}{\textsf{anyway neutral to doubles and very very positive about other forsakenlings. feel free 2 say hai !!!!}}$
   <br>
-  $\small\color{#334a36}{\textsf{c+h and interact freely im very friendly just awkward and dont always notice people talking 2 me.. reach me @piperxd on disc!}}$
+  $\small\color{#334a36}{\textsf{c+h and interact freely, im just ALWAYS offtab so expect late response. reach me @piperxd on disc! for quick reply!}}$
   <br>
   <br>
   <br>
