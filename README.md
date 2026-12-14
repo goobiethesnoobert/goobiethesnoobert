@@ -1,6 +1,12 @@
 <p align="center">
     <img width="800" src="https://files.catbox.moe/j91b0c.gif" alt="starry border">
   <br>
+    <br>
+</p>
+<p align="left"><em>"all of the time we waste, the time we share, i love it so"</em></p>
+<p align="center">
+    <br>
+    <br>
 <img width="20" src="https://files.catbox.moe/4e1dci.gif" alt="bunny waving">  $\Large\color{#c8aeeb}{\textsf{˚˖𓍢ִ ❀ greetings! ❀࿐}}$  <img width="20" src="https://files.catbox.moe/v6u5b9.gif" alt="lavender?">
   <br>
   <br>
@@ -62,3 +68,10 @@
      <img width="100" src="https://files.catbox.moe/r75eqr.png" alt="fuck ai">
   <img width="100" src="https://files.catbox.moe/90zdrh.png" alt="eyes..">
    <img width="100" src="https://files.catbox.moe/yxjfx8.png" alt="azure stampp">
+   <br>
+   <br>
+    <img width="800" src="https://files.catbox.moe/j91b0c.gif" alt="starry border">
+    <br>
+    <br>
+    <p align="right"><em>"the time we've spent while being lost inside these woods, all alone"</em></p>
+    </p>
